@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commit &middot; Approvals &amp; Decisions</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/deck.css">
+<link rel="stylesheet" href="assets/present.css">
+<style>
+  .scopetag { display:inline-block; font-size:.58rem; letter-spacing:.09em; text-transform:uppercase;
+    font-weight:700; padding:.14rem .5rem; margin-left:.4rem; color:var(--ink); background:var(--gold); vertical-align:middle; }
+</style>
+</head>
+<body data-base="" data-deck="commit">
+
+<header class="mast"><div class="wrap">
+  <span class="num">04 &middot; Commit</span>
+  <h1>The approvals &mdash; and the decisions to determine</h1>
+  <p>Lock the design review (accept or reject each area, with notes), then work the open decisions &mdash;
+     some of which affect scope. Everything here is saved in your browser.</p>
+</div></header>
+
+<main><div class="wrap">
+  <div class="ctl"><span class="datefld"><span>Committed on</span><input type="date" data-persist="date"></span></div>
+
+  <h2 class="sec">Design-review approvals</h2>
+  <p class="sec-note">Mark each accepted or rejected, and add any conditions.</p>
+  <div class="mlist">
+    <div class="mrow"><span class="mnum">1</span>
+      <div><h3>Two-brand navigation</h3><p>One platform, separate Gynecology and Weight Clinic navigation, with a clear two-door home.</p>
+        <div class="verdict">
+          <label><input type="radio" name="v-nav" value="accept" data-persist="v-nav"> Accepted with notes</label>
+          <label class="rej"><input type="radio" name="v-nav" value="reject" data-persist="v-nav"> Rejected with notes</label>
+        </div>
+        <textarea class="notes" data-persist="n-nav" placeholder="Notes&hellip;"></textarea></div></div>
+    <div class="mrow"><span class="mnum">2</span>
+      <div><h3>Photography direction</h3><p>The four shots and the location-centered direction (Dr.&nbsp;Summers, office, Kacy + Montclair Road).</p>
+        <div class="verdict">
+          <label><input type="radio" name="v-photo" value="accept" data-persist="v-photo"> Accepted with notes</label>
+          <label class="rej"><input type="radio" name="v-photo" value="reject" data-persist="v-photo"> Rejected with notes</label>
+        </div>
+        <textarea class="notes" data-persist="n-photo" placeholder="Notes&hellip;"></textarea></div></div>
+    <div class="mrow"><span class="mnum">3</span>
+      <div><h3>Content &amp; legacy-page disposition</h3><p>Page content as approved on the review, plus which legacy pages migrate, stay, or retire.</p>
+        <div class="verdict">
+          <label><input type="radio" name="v-content" value="accept" data-persist="v-content"> Accepted with notes</label>
+          <label class="rej"><input type="radio" name="v-content" value="reject" data-persist="v-content"> Rejected with notes</label>
+        </div>
+        <textarea class="notes" data-persist="n-content" placeholder="Notes&hellip;"></textarea></div></div>
+  </div>
+
+  <h2 class="sec">Decisions to determine</h2>
+  <p class="sec-note">The open calls &mdash; a few affect scope. Capture the direction and owner for each.</p>
+  <div class="mlist">
+    <div class="mrow mrow--gold"><span class="mnum">1</span>
+      <div><h3>ERP integration <span class="scopetag">Adds to scope</span></h3><p>How / if the site integrates with the ERP system. Possible, but adds to scope &mdash; decide whether to explore now or defer.</p>
+        <div class="verdict">
+          <label><input type="radio" name="d-erp" value="explore" data-persist="d-erp"> Explore (scope it)</label>
+          <label class="rej"><input type="radio" name="d-erp" value="defer" data-persist="d-erp"> Defer to Phase 2</label>
+        </div>
+        <textarea class="notes" data-persist="dn-erp" placeholder="Which ERP, what data, who owns the conversation&hellip;"></textarea></div></div>
+
+    <div class="mrow"><span class="mnum">2</span>
+      <div><h3>Weight-clinic courses &amp; videos</h3><p>Approve placement of the weight-clinic courses and videos in the site / navigation.</p>
+        <label class="datefld" style="text-transform:none;letter-spacing:0;color:var(--muted)"><input type="checkbox" data-persist="d-courses" style="width:16px;height:16px;accent-color:var(--olive)"> Placement approved</label>
+        <textarea class="notes" data-persist="dn-courses" placeholder="Where they live, order, gated or open&hellip;"></textarea></div></div>
+
+    <div class="mrow"><span class="mnum">3</span>
+      <div><h3>Form submission routing</h3><p>Where each form goes &mdash; which clinic &mdash; and who is responsible for handling submissions.</p>
+        <textarea class="notes" data-persist="dn-forms" placeholder="Gyn &rarr; owner/email &middot; Weight Clinic &rarr; owner/email&hellip;"></textarea></div></div>
+
+    <div class="mrow"><span class="mnum">4</span>
+      <div><h3>Social links</h3><p>Which social platforms to link, and the handles/URLs.</p>
+        <textarea class="notes" data-persist="dn-social" placeholder="Facebook / Instagram / &hellip; handles&hellip;"></textarea></div></div>
+
+    <div class="mrow"><span class="mnum">5</span>
+      <div><h3>Weight-loss products &amp; promotion</h3><p>Which products to feature and how they&rsquo;re promoted on the Weight Clinic side.</p>
+        <textarea class="notes" data-persist="dn-products" placeholder="Products to show, promotion approach&hellip;"></textarea></div></div>
+
+    <div class="mrow"><span class="mnum">6</span>
+      <div><h3>SEO / AEO &mdash; after launch</h3><p>Effort and options for search &amp; answer-engine optimization &mdash; a post-launch conversation.</p>
+        <div class="verdict">
+          <label><input type="radio" name="d-seo" value="yes" data-persist="d-seo"> Plan post-launch</label>
+          <label class="rej"><input type="radio" name="d-seo" value="later" data-persist="d-seo"> Revisit later</label>
+        </div>
+        <textarea class="notes" data-persist="dn-seo" placeholder="Scope, budget, who owns it&hellip;"></textarea></div></div>
+  </div>
+
+  <h2 class="sec">Commitments &amp; dates</h2>
+  <p class="sec-note">The logistics that set the timeline.</p>
+  <div class="mlist">
+    <div class="mrow mrow--gold"><span class="mnum">A</span>
+      <div><h3>Photo shoot date &amp; locations</h3><p>The single biggest driver of the timeline &mdash; lock a date and the locations (incl. Montclair Road).</p>
+        <div class="ctl"><span class="datefld"><span>Shoot date</span><input type="date" data-persist="d-shoot"></span></div>
+        <textarea class="notes" data-persist="dn-shoot" placeholder="Locations + confirmed date&hellip;"></textarea></div></div>
+    <div class="mrow mrow--gold"><span class="mnum">B</span>
+      <div><h3>Content deadline</h3><p>Provider bios, services, hours, directions. Anything outstanding ships as editable placeholders.</p>
+        <div class="ctl"><span class="datefld"><span>Content due</span><input type="date" data-persist="d-content"></span></div>
+        <textarea class="notes" data-persist="dn-content" placeholder="Owner + due date&hellip;"></textarea></div></div>
+    <div class="mrow mrow--gold"><span class="mnum">C</span>
+      <div><h3>Single-review commitment</h3><p>All feedback gathered in this one review; further rounds become a Phase 2 item.</p>
+        <div class="verdict">
+          <label><input type="radio" name="d-single" value="yes" data-persist="d-single"> Agreed</label>
+          <label class="rej"><input type="radio" name="d-single" value="no" data-persist="d-single"> Not yet</label>
+        </div></div></div>
+  </div>
+
+  <div class="bar2"><span class="saved">Saved locally in your browser &mdash; survives reloads. No database.</span></div>
+
+  <footer class="deckfoot">Commit &middot; Summers Weight Clinic &amp; Gynecology &middot; approvals locked, decisions recorded.</footer>
+</div></main>
+
+<script src="assets/js/present.js?v=1"></script>
+<script src="assets/js/deck.js"></script>
+</body>
+</html>

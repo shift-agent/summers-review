@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Review &middot; Summers Weight Clinic &amp; Gynecology</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/deck.css">
+<link rel="stylesheet" href="assets/present.css">
+<style>
+  .walk { background:var(--warm); border:1px solid var(--line); padding:1.1rem 1.3rem; margin:.2rem 0 1rem; }
+  .walk h3 { font-family:var(--serif); font-weight:600; font-size:1.14rem; margin:0 0 .2rem; color:var(--ink); }
+  .walk p.sub { margin:0 0 .7rem; font-size:.84rem; color:var(--body); }
+  .walk__links { display:flex; flex-wrap:wrap; gap:.5rem; }
+  .walk__links a { font-size:.82rem; color:var(--ink); background:var(--white); border:1px solid var(--line); padding:.5rem .85rem; text-decoration:none; }
+  .walk__links a:hover { border-color:var(--accent); color:var(--accent); }
+  .walk__links a.legacy { border-style:dashed; color:var(--muted); }
+  /* per-item approve checkbox */
+  .ck { display:inline-flex; align-items:center; gap:.4rem; font-size:.7rem; font-weight:700; letter-spacing:.05em;
+    text-transform:uppercase; color:var(--muted); cursor:pointer; }
+  .ck input { width:16px; height:16px; accent-color:var(--olive); }
+  .mrow label.ck { margin-top:.6rem; }
+  /* content-approval grid */
+  .capprove { display:grid; grid-template-columns:1fr 1fr; gap:.5rem; margin:.2rem 0 1.4rem; }
+  .capprove .crow { display:flex; align-items:center; justify-content:space-between; gap:.8rem;
+    background:var(--white); border:1px solid var(--line); border-left:3px solid var(--accent); padding:.7rem .9rem; }
+  .capprove .crow.is-ok { border-left-color:var(--olive); }
+  .capprove .crow a { font-size:.86rem; color:var(--ink); text-decoration:none; font-weight:600; }
+  .capprove .crow a:hover { color:var(--accent); }
+  @media (max-width:640px){ .capprove { grid-template-columns:1fr; } }
+</style>
+</head>
+<body data-base="">
+
+<!-- Live-site links ride in the presentation bar on this step -->
+<template id="present-extras">
+  <span>Live:</span>
+  <a href="https://summersgynecology.com" target="_blank" rel="noopener">Gynecology &#8599;</a>
+  <span class="sep">&middot;</span>
+  <a href="https://summersweightclinic.com" target="_blank" rel="noopener">Weight Clinic &#8599;</a>
+</template>
+
+<header class="mast"><div class="wrap">
+  <span class="num">03 &middot; Design Review</span>
+  <h1>Walk the site &mdash; one review</h1>
+  <p>The site as it stands on staging. Walk each page, capture the photography we need, and approve the
+     content page by page. This is the single review &mdash; decisions and sign-off are recorded on the next
+     step, Commit.</p>
+</div></header>
+
+<main><div class="wrap">
+
+  <h2 class="sec">Walk the pages</h2>
+  <p class="sec-note">The primary pages in the new structure &mdash; each opens on staging in a new tab.</p>
+  <div class="walk">
+    <div class="walk__links">
+      <a href="https://staging.summersgynecology.com/" target="_blank" rel="noopener">Home</a>
+      <a href="https://staging.summersgynecology.com/about/" target="_blank" rel="noopener">About</a>
+      <a href="https://staging.summersgynecology.com/gynecology/" target="_blank" rel="noopener">Gynecology</a>
+      <a href="https://staging.summersgynecology.com/weight-loss/" target="_blank" rel="noopener">Weight Loss</a>
+      <a href="https://staging.summersgynecology.com/weight-management-class/" target="_blank" rel="noopener">Weight-Management Class</a>
+      <a href="https://staging.summersgynecology.com/new-patients/" target="_blank" rel="noopener">New Patients</a>
+      <a href="https://staging.summersgynecology.com/new-patients-wl/" target="_blank" rel="noopener">New Patients &mdash; WL</a>
+      <a href="https://staging.summersgynecology.com/contact/" target="_blank" rel="noopener">Contact</a>
+    </div>
+  </div>
+  <div class="walk">
+    <h3>Legacy pages &mdash; decide migrate or retire</h3>
+    <p class="sub">Earlier-build pages, shown dashed. Recommendation: fold the weight-clinic ones into Weight Loss, keep Billing &amp; Insurance, retire the duplicate About / Contact.</p>
+    <div class="walk__links">
+      <a class="legacy" href="https://staging.summersgynecology.com/our-services/" target="_blank" rel="noopener">Our Services</a>
+      <a class="legacy" href="https://staging.summersgynecology.com/our-program/" target="_blank" rel="noopener">Our Program</a>
+      <a class="legacy" href="https://staging.summersgynecology.com/appetite-suppressants/" target="_blank" rel="noopener">Appetite Suppressants</a>
+      <a class="legacy" href="https://staging.summersgynecology.com/billing-and-insurance/" target="_blank" rel="noopener">Billing &amp; Insurance</a>
+      <a class="legacy" href="https://staging.summersgynecology.com/about-us/" target="_blank" rel="noopener">About Us (old)</a>
+      <a class="legacy" href="https://staging.summersgynecology.com/contact-us/" target="_blank" rel="noopener">Contact Us (old)</a>
+      <a class="legacy" href="https://staging.summersgynecology.com/home-page-summers-weight-clinic/" target="_blank" rel="noopener">Weight Clinic Home (old)</a>
+    </div>
+  </div>
+
+  <h2 class="sec">Photography we need</h2>
+  <p class="sec-note">The shots that unlock the pages. Check each as it&rsquo;s received &amp; approved.</p>
+  <div class="mlist">
+    <div class="mrow"><span class="mnum">1</span>
+      <div><h3>Dr. Summers</h3><p>An updated portrait &mdash; or written approval to keep the current one.</p>
+        <label class="ck"><input type="checkbox" data-persist="ph1"> Received &amp; approved</label></div></div>
+    <div class="mrow"><span class="mnum">2</span>
+      <div><h3>New office photos</h3><p>Interior / exterior of the office &mdash; staff to pick the preferred set.</p>
+        <label class="ck"><input type="checkbox" data-persist="ph2"> Received &amp; approved</label></div></div>
+    <div class="mrow"><span class="mnum">3</span>
+      <div><h3>Kacy &mdash; Montclair Road</h3><p>Portrait of Kacy for the Montclair Road location.</p>
+        <label class="ck"><input type="checkbox" data-persist="ph3"> Received &amp; approved</label></div></div>
+    <div class="mrow"><span class="mnum">4</span>
+      <div><h3>Montclair Road location</h3><p>Photo of the Montclair Road office / building itself.</p>
+        <label class="ck"><input type="checkbox" data-persist="ph4"> Received &amp; approved</label></div></div>
+  </div>
+
+  <h2 class="sec">Content approval &mdash; every page</h2>
+  <p class="sec-note">Approve the copy on each page. Tick as each is signed off &mdash; saved in your browser.</p>
+  <div class="capprove">
+    <div class="crow"><a href="https://staging.summersgynecology.com/" target="_blank" rel="noopener">Home</a><label class="ck"><input type="checkbox" data-persist="c-home"> Approved</label></div>
+    <div class="crow"><a href="https://staging.summersgynecology.com/about/" target="_blank" rel="noopener">About</a><label class="ck"><input type="checkbox" data-persist="c-about"> Approved</label></div>
+    <div class="crow"><a href="https://staging.summersgynecology.com/gynecology/" target="_blank" rel="noopener">Gynecology</a><label class="ck"><input type="checkbox" data-persist="c-gyn"> Approved</label></div>
+    <div class="crow"><a href="https://staging.summersgynecology.com/weight-loss/" target="_blank" rel="noopener">Weight Loss</a><label class="ck"><input type="checkbox" data-persist="c-wl"> Approved</label></div>
+    <div class="crow"><a href="https://staging.summersgynecology.com/weight-management-class/" target="_blank" rel="noopener">Weight-Management Class</a><label class="ck"><input type="checkbox" data-persist="c-class"> Approved</label></div>
+    <div class="crow"><a href="https://staging.summersgynecology.com/new-patients/" target="_blank" rel="noopener">New Patients</a><label class="ck"><input type="checkbox" data-persist="c-newpt"> Approved</label></div>
+    <div class="crow"><a href="https://staging.summersgynecology.com/new-patients-wl/" target="_blank" rel="noopener">New Patients &mdash; WL</a><label class="ck"><input type="checkbox" data-persist="c-newptwl"> Approved</label></div>
+    <div class="crow"><a href="https://staging.summersgynecology.com/contact/" target="_blank" rel="noopener">Contact</a><label class="ck"><input type="checkbox" data-persist="c-contact"> Approved</label></div>
+  </div>
+
+  <textarea class="notes" data-persist="dr-notes" placeholder="Review notes &mdash; changes to make, per page&hellip;"></textarea>
+
+  <footer class="deckfoot">Design Review &middot; Summers Weight Clinic &amp; Gynecology &middot; the one review &mdash; decisions are recorded on the Commit step.</footer>
+</div></main>
+
+<script src="assets/js/present.js?v=1"></script>
+<script src="assets/js/deck.js"></script>
+</body>
+</html>
